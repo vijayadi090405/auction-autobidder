@@ -1,0 +1,9 @@
+# Local test profiles / browser data
+*.log
+.DS_Store
+Thumbs.db
+# Build archives
+*.zip
+# Editor files
+.vscode/
+.idea/

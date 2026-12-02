@@ -1,0 +1,41 @@
+{
+  "manifest_version": 3,
+  "name": "Auction AutoBidder (AuctionTiger)",
+  "version": "1.3.0",
+  "description": "Auto-bids on the AuctionTiger bidding hall: fast engine (parallel + auto re-send), rank filter, ignore Sr no., multi-tab split, iterations, timed start.",
+  "permissions": [
+    "storage",
+    "system.display",
+    "power"
+  ],
+  "host_permissions": [
+    "*://*/EPROC/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Auction AutoBidder"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*/EPROC/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "*://*/EPROC/*"
+      ],
+      "js": [
+        "inject.js"
+      ],
+      "run_at": "document_idle",
+      "world": "MAIN"
+    }
+  ]
+}
