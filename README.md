@@ -8,7 +8,7 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-Vanilla-F7DF1E?logo=javascript&logoColor=111)
 ![Status](https://img.shields.io/badge/Status-Project%20Showcase-informational)
 
-[Demo Video](#demo) · [Installation](#installation) · [Usage](#usage)
+[Demo](#demo) · [Installation](#installation) · [Usage](#usage)
 
 </div>
 
@@ -33,9 +33,7 @@ The project focuses on user-configurable bidding behaviour, parallel execution, 
 
 ## Demo
 
-- **Walkthrough:** `<!-- Add demo video URL -->`
-- **Screenshots:** add images under `assets/screenshots/` and embed them here.
-- **Release package:** add a tested extension ZIP under GitHub Releases when publication is authorised.
+<img width="357" height="822" alt="image" src="https://github.com/user-attachments/assets/839a97d8-e483-4e04-a992-43170dd650db" />
 
 ## Technology
 
