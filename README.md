@@ -10,6 +10,11 @@
 
 [Features](#-features) · [Install](#-install-in-60-seconds) · [How to use](#-how-to-use) · [How it works](#-how-it-works)
 
+> **Live Demo (Mock Environment):** [Mock Auction Server with Autobidder](https://auction-autobidder-mock.onrender.com)
+>
+> This is a publicly hosted demonstration of the Auction AutoBidder extension using a simulated AuctionTiger bidding environment. It is intended solely for testing and showcasing the extension's functionality. No real auctions, bids, transactions, or AuctionTiger accounts are involved. The mock server reproduces selected auction workflows for demonstration purposes only.
+
+
 <img width="357" alt="Auction AutoBidder control panel" src="https://github.com/user-attachments/assets/839a97d8-e483-4e04-a992-43170dd650db" />
 
 </div>
