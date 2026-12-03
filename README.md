@@ -8,7 +8,7 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-Vanilla-F7DF1E?style=flat-square&logo=javascript&logoColor=111)
 ![Version](https://img.shields.io/badge/version-1.3.0-6E56CF?style=flat-square)
 
-[Features](#-features) · [Install](#-install-in-60-seconds) · [How to use](#how-to-use) · [How it works](#how-it-works)
+[Features](#-features) · [Install](#-install-in-60-seconds) · [How to use](#-how-to-use) · [How it works](#-how-it-works)
 
 <img width="357" alt="Auction AutoBidder control panel" src="https://github.com/user-attachments/assets/839a97d8-e483-4e04-a992-43170dd650db" />
 
